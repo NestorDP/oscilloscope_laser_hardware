@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "oscilloscope_laser_Library")(type "KiCad")(uri "/home/nestor/repositories/oscilloscope_laser_hardware/oscilloscope_laser_Library.kicad_sym")(options "")(descr ""))
+)
